@@ -15,11 +15,6 @@
 * **H.265** nhẹ hơn H.264.
 * **Preset** chậm hơn = nén tốt hơn.
 
-## Yêu cầu
-
-* Windows 10/11
-* FFmpeg (nếu app không tích hợp sẵn)
-
 ## Tác giả
 
 Văn Quân
